@@ -1,0 +1,30 @@
+- [ ] **The Linux Journey
+    - [ ] Grasshopper
+        - [x] Getting Started
+        - [x] Command Line
+        - [ ] Text-Fu
+        - [ ] Advanced Text-Fu
+        - [x] User Management
+        - [ ] Permissons
+        - [ ] Processes
+        - [x] Packages
+    - [ ] Journeyman
+        - [ ] Devices
+        - [ ] The Filesystem
+        - [ ] Boot the System
+        - [ ] Kernel
+        - [ ] Init
+        - [ ] Process Utilization
+        - [ ] Logging
+    - [ ] Networking Nomad
+        - [ ] Network Sharing
+        - [ ] Network Basics
+        - [ ] Subnetting
+        - [ ] Routing
+        - [ ] Network Config
+        - [ ] Troubleshooting
+        - [ ] DNS
+- [ ] The Kernel Labs
+    - [ ] 
+- [ ] The linux Programming Interface
+	    - [ ] 

@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"300a52195e5db428","x":-160,"y":-380,"width":170,"height":50,"type":"text","text":"GTK Classes"},
+		{"id":"6738a79fefa820b3","x":-160,"y":-280,"width":180,"height":50,"type":"text","text":"Constructors"},
+		{"id":"be20c34f274756c4","x":-160,"y":-200,"width":216,"height":50,"type":"text","text":"Instance Methods"},
+		{"id":"b73196ce1fc45f6d","x":-160,"y":40,"width":190,"height":50,"type":"text","text":"Virtual Methods"},
+		{"id":"064412d16760e87a","x":-160,"y":-40,"width":125,"height":50,"type":"text","text":"Signals"},
+		{"id":"120167224613bf98","x":-160,"y":-120,"width":160,"height":50,"type":"text","text":"Properties"}
+	],
+	"edges":[
+		{"id":"5b7ab0c5ec55271b","fromNode":"300a52195e5db428","fromSide":"left","toNode":"6738a79fefa820b3","toSide":"left"},
+		{"id":"faeada4058190a79","fromNode":"300a52195e5db428","fromSide":"left","toNode":"be20c34f274756c4","toSide":"left"},
+		{"id":"5b61f7650491b97a","fromNode":"300a52195e5db428","fromSide":"left","toNode":"120167224613bf98","toSide":"left"},
+		{"id":"a10f331722f6f6f9","fromNode":"300a52195e5db428","fromSide":"left","toNode":"064412d16760e87a","toSide":"left"},
+		{"id":"61ab6ccaf4c6b18f","fromNode":"300a52195e5db428","fromSide":"left","toNode":"b73196ce1fc45f6d","toSide":"left"}
+	]
+}

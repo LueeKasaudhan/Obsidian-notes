@@ -1,0 +1,2 @@
+- Communication flow of UART, SPI, and I2C
+- what is the role of swclk ? and how does it comes in play with swdio

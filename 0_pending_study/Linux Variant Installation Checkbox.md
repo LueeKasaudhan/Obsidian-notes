@@ -1,0 +1,3 @@
+- [x] **Arch Linux Installation**
+- [x] **Gentoo Linux Installation
+- [ ] **Linux From Scratch Installation**

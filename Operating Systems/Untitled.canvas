@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"6af508143dbabf02","type":"file","file":"Pasted image 20250227003421.png","x":-1160,"y":-400,"width":443,"height":260},
+		{"id":"08962c1ec9832ae8","type":"file","file":"Pasted image 20250227005111.png","x":-640,"y":-502,"width":670,"height":204},
+		{"id":"117931af46b6ee2b","type":"file","file":"Pasted image 20250227005258.png","x":-800,"y":40,"width":443,"height":160}
+	],
+	"edges":[
+		{"id":"8c2a615a449c291f","fromNode":"6af508143dbabf02","fromSide":"bottom","toNode":"117931af46b6ee2b","toSide":"top","label":"task_struct -> in sched.h"},
+		{"id":"dd9e713d61ff110c","fromNode":"08962c1ec9832ae8","fromSide":"bottom","toNode":"117931af46b6ee2b","toSide":"top","label":"thread_info -> architecture based"}
+	]
+}

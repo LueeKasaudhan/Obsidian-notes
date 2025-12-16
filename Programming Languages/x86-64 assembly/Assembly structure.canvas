@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"be2e834e1598677d","x":-239,"y":-217,"width":152,"height":60,"type":"text","text":"Assembly"},
+		{"id":"f41bcf5ec0a52b3b","x":-520,"y":-100,"width":154,"height":50,"type":"text","text":"Instruction"},
+		{"id":"fc7544efe9a65149","x":-239,"y":100,"width":147,"height":50,"type":"text","text":"Directives"},
+		{"id":"3dc064db6c3a9b9b","x":-40,"y":-75,"width":164,"height":50,"type":"text","text":"Comments"},
+		{"id":"7d1b9858e1d1460c","x":200,"y":-100,"width":112,"height":50,"type":"text","text":"Labels"}
+	],
+	"edges":[
+		{"id":"db8ea613730b2d37","fromNode":"be2e834e1598677d","fromSide":"bottom","toNode":"fc7544efe9a65149","toSide":"top","label":".section .text\n.string \"foobar\"\n.long 0x12345678"},
+		{"id":"a5060ee9e102dac8","fromNode":"be2e834e1598677d","fromSide":"bottom","toNode":"f41bcf5ec0a52b3b","toSide":"top","label":"mov eax, 0"},
+		{"id":"10a290a9252e36c7","fromNode":"be2e834e1598677d","fromSide":"bottom","toNode":"3dc064db6c3a9b9b","toSide":"top","label":"foo:\n .string \"foobar\""},
+		{"id":"4852ba298888714a","fromNode":"be2e834e1598677d","fromSide":"right","toNode":"7d1b9858e1d1460c","toSide":"top","label":"# this is a comment\n; this is also a comment"}
+	]
+}

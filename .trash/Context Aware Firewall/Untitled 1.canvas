@@ -1,0 +1,41 @@
+{
+	"nodes":[
+		{"id":"fcd4dfa55542a940","type":"text","text":"Web Interface","x":405,"y":-170,"width":171,"height":60,"color":"#1e00ff"},
+		{"id":"efb5e457ceeae0e6","type":"text","text":"Policy Management System","x":405,"y":-105,"width":292,"height":50,"color":"#d6cf05"},
+		{"id":"028e79313179e317","type":"text","text":"Real-Time Dashboard","x":406,"y":-35,"width":227,"height":60,"color":"#1e00ff"},
+		{"id":"322a9b96b1527129","type":"text","text":"Alert Management System","x":406,"y":35,"width":274,"height":50,"color":"#cfd605"},
+		{"id":"db786353ba0001d3","type":"text","text":"   **AI/ML Anomaly   Detection System**","x":39,"y":195,"width":242,"height":90,"color":"5"},
+		{"id":"9edb1ec97b73d828","type":"text","text":"Data Analysis Tool ","x":299,"y":420,"width":277,"height":55,"color":"4"},
+		{"id":"6c35ccccc348d1dd","type":"text","text":"Mathematical Analysis","x":299,"y":310,"width":239,"height":50,"color":"#d11010"},
+		{"id":"77273723e0d5ee04","type":"text","text":"Graphics and Visuality","x":-239,"y":420,"width":249,"height":50,"color":"#d11010"},
+		{"id":"2643d4bc58d47fb1","type":"text","text":"Machine Learning ","x":-204,"y":310,"width":214,"height":50,"color":"4"},
+		{"id":"c0ed2de92b6419e0","type":"text","text":"Database","x":-184,"y":-165,"width":140,"height":60,"color":"6"},
+		{"id":"1f60b706dcde2fb6","type":"text","text":"Firewall Agent\n(Running on End-Points)","x":-220,"y":10,"width":176,"height":100,"color":"2"},
+		{"id":"b4a26f2c5b38a080","type":"text","text":"Anomaly Data Storage","x":-373,"y":-110,"width":169,"height":85,"color":"#ac7e1b"},
+		{"id":"5e96c8e51048ea32","type":"text","text":"Policy and Log Storage","x":-384,"y":-225,"width":180,"height":85,"color":"#0e5d5c"},
+		{"id":"0e720eee419a8745","type":"text","text":"Traffic Monitoring Module","x":-552,"y":-5,"width":264,"height":50,"color":"#087efd"},
+		{"id":"336aa4983ea8d848","type":"text","text":"Firewall Policy Management","x":-568,"y":60,"width":280,"height":50,"color":"#d91c81"},
+		{"id":"3986dcbca097dcb4","type":"text","text":"Data Collection and Logging","x":-586,"y":120,"width":298,"height":50,"color":"#0a75f0"},
+		{"id":"7e3a9ec37e71c3ae","type":"text","text":"Centralized Management Colsole","x":39,"y":-35,"width":242,"height":60,"color":"1"},
+		{"id":"7626af1840561c70","type":"text","text":"Centralized Application-Context Aware Firewall","x":0,"y":-225,"width":320,"height":60,"color":"4"}
+	],
+	"edges":[
+		{"id":"9b65a293b1b8e7e7","fromNode":"db786353ba0001d3","fromSide":"top","toNode":"7626af1840561c70","toSide":"bottom","toEnd":"none"},
+		{"id":"901c2eed300ce455","fromNode":"7e3a9ec37e71c3ae","fromSide":"right","toNode":"fcd4dfa55542a940","toSide":"left"},
+		{"id":"06850f48ee26ccfb","fromNode":"7e3a9ec37e71c3ae","fromSide":"right","toNode":"efb5e457ceeae0e6","toSide":"left"},
+		{"id":"0e92026a79a198d4","fromNode":"7e3a9ec37e71c3ae","fromSide":"right","toNode":"028e79313179e317","toSide":"left"},
+		{"id":"cf2cee4a73383dfd","fromNode":"7e3a9ec37e71c3ae","fromSide":"right","toNode":"322a9b96b1527129","toSide":"left"},
+		{"id":"0cffdf70f4ef3257","fromNode":"0e720eee419a8745","fromSide":"left","toNode":"3986dcbca097dcb4","toSide":"left","fromEnd":"arrow"},
+		{"id":"174ab86315e36ff4","fromNode":"7e3a9ec37e71c3ae","fromSide":"left","toNode":"1f60b706dcde2fb6","toSide":"right"},
+		{"id":"2d237a1a068ccca6","fromNode":"db786353ba0001d3","fromSide":"left","toNode":"2643d4bc58d47fb1","toSide":"top"},
+		{"id":"bfccc93066042384","fromNode":"db786353ba0001d3","fromSide":"right","toNode":"6c35ccccc348d1dd","toSide":"top"},
+		{"id":"f9d3d34d5d8bd3aa","fromNode":"db786353ba0001d3","fromSide":"bottom","toNode":"77273723e0d5ee04","toSide":"right"},
+		{"id":"b52bd540f0bedf42","fromNode":"db786353ba0001d3","fromSide":"bottom","toNode":"9edb1ec97b73d828","toSide":"left"},
+		{"id":"9793e8c3ba15a5d2","fromNode":"1f60b706dcde2fb6","fromSide":"left","toNode":"0e720eee419a8745","toSide":"right"},
+		{"id":"daba93cb89723dfe","fromNode":"7e3a9ec37e71c3ae","fromSide":"left","toNode":"c0ed2de92b6419e0","toSide":"right"},
+		{"id":"b4678fa9a423285f","fromNode":"c0ed2de92b6419e0","fromSide":"bottom","toNode":"5e96c8e51048ea32","toSide":"right"},
+		{"id":"b551d767e3d241a0","fromNode":"c0ed2de92b6419e0","fromSide":"top","toNode":"b4a26f2c5b38a080","toSide":"right"},
+		{"id":"6fc02bbe32def4c5","fromNode":"1f60b706dcde2fb6","fromSide":"bottom","toNode":"3986dcbca097dcb4","toSide":"right"},
+		{"id":"09d3d8a77890c4f2","fromNode":"1f60b706dcde2fb6","fromSide":"left","toNode":"336aa4983ea8d848","toSide":"right"}
+	]
+}

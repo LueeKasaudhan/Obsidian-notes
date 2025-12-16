@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"78248c99fc200f0b","x":-151,"y":-480,"width":250,"height":60,"type":"text","text":"IP address parts"},
+		{"id":"d66dd7b9564069ff","x":831,"y":-480,"width":250,"height":60,"type":"text","text":"192.168.3.78"},
+		{"id":"e4717cef2839d8fd","x":828,"y":-369,"width":257,"height":119,"type":"text","text":"four sets of number seperated by dots\nnumber range :- 0 to 255"},
+		{"id":"a52fd8b65799aab1","x":-401,"y":-220,"width":250,"height":92,"type":"text","text":"represent network address divided into **subnets**"},
+		{"id":"9b1de5d9de14c216","x":1185,"y":-540,"width":320,"height":60,"type":"text","text":"192.168.3 **Network ID (subnet ID)**"},
+		{"id":"296fdabb25c3d998","x":1185,"y":-420,"width":320,"height":60,"type":"text","text":"78 **Host ID**\ne.g. 78'th pc on that subnet"},
+		{"id":"f8c290e30dc2d6a9","x":-1060,"y":-204,"width":350,"height":60,"type":"text","text":"Class C:- first set ranges from 192-223 small organization"},
+		{"id":"80820769dc8b062d","x":-1060,"y":-128,"width":350,"height":60,"type":"text","text":"Class D:- first set ranges from 224-239 multicast address"},
+		{"id":"7aca340104d964a4","x":-1060,"y":-40,"width":350,"height":60,"type":"text","text":"Class E:- first set ranges from 240-255 experimental purpose"},
+		{"id":"e9d2117281cfd26e","x":-1060,"y":-280,"width":350,"height":60,"type":"text","text":"Class B:- first set ranges from 128-191 medium organization"},
+		{"id":"f467d33abe7ea7cc","x":-1060,"y":-370,"width":350,"height":60,"type":"text","text":"Class A:- first set ranges from 1-126 large organization"},
+		{"id":"44b13e65764edfe7","x":-1460,"y":-98,"width":304,"height":60,"type":"text","text":"reserved for use by ISP's\nNo individual host on network"},
+		{"id":"4481f906ae326046","x":99,"y":-340,"width":250,"height":60,"type":"text","text":"Node identifier (host ID)"},
+		{"id":"280ccecf1e19bf00","x":-401,"y":-340,"width":250,"height":60,"type":"text","text":"Network identifier (subnet ID)"},
+		{"id":"2a5180cabaced947","x":-1060,"y":40,"width":350,"height":60,"type":"text","text":"first set 127 :- local pc ip 127.0.0.0"},
+		{"id":"68279843591c0012","x":-1060,"y":-525,"width":260,"height":135,"type":"text","text":"**subnetting**:- taking a bigger network and splitting it into smaller network called **subnets**"}
+	],
+	"edges":[
+		{"id":"540b1277a95ad853","fromNode":"78248c99fc200f0b","fromSide":"bottom","toNode":"4481f906ae326046","toSide":"top"},
+		{"id":"32048f189ca4527f","fromNode":"78248c99fc200f0b","fromSide":"bottom","toNode":"280ccecf1e19bf00","toSide":"top"},
+		{"id":"3081b99534622b40","fromNode":"78248c99fc200f0b","fromSide":"right","toNode":"d66dd7b9564069ff","toSide":"left"},
+		{"id":"5a5abc629ad02510","fromNode":"d66dd7b9564069ff","fromSide":"bottom","toNode":"e4717cef2839d8fd","toSide":"top"},
+		{"id":"899ac70fa395045c","fromNode":"280ccecf1e19bf00","fromSide":"bottom","toNode":"a52fd8b65799aab1","toSide":"top"},
+		{"id":"42135764a4403927","fromNode":"d66dd7b9564069ff","fromSide":"right","toNode":"9b1de5d9de14c216","toSide":"left"},
+		{"id":"62673fe02413a159","fromNode":"d66dd7b9564069ff","fromSide":"right","toNode":"296fdabb25c3d998","toSide":"left"},
+		{"id":"2095dee06df21d8e","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"f467d33abe7ea7cc","toSide":"right"},
+		{"id":"842f46fac2554a7a","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"e9d2117281cfd26e","toSide":"right"},
+		{"id":"8990f6499fc65a22","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"f8c290e30dc2d6a9","toSide":"right"},
+		{"id":"a5ef21b6be013a3d","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"80820769dc8b062d","toSide":"right"},
+		{"id":"5b46963d5a2a78ac","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"7aca340104d964a4","toSide":"right"},
+		{"id":"8e566e0117983087","fromNode":"80820769dc8b062d","fromSide":"left","toNode":"44b13e65764edfe7","toSide":"right"},
+		{"id":"8a6794aa016865cc","fromNode":"7aca340104d964a4","fromSide":"left","toNode":"44b13e65764edfe7","toSide":"right"},
+		{"id":"45175e2c068a4720","fromNode":"a52fd8b65799aab1","fromSide":"left","toNode":"2a5180cabaced947","toSide":"right"}
+	]
+}

@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "73f9d987ebbe6146",
+    "type": "split",
+    "children": [
+      {
+        "id": "27d640f3c33050ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a7b1912be106fe4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-Windows-Skill tree/Reading list Per-Phase.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Reading list Per-Phase"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a2bfcdcdc3c3e695",
+    "type": "split",
+    "children": [
+      {
+        "id": "0193075e4ce90529",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "34be207118fb3342",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0af10e98a252132d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "segment register",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e7e4eaef26b93673",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Operating Systems/OStep.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OStep"
+            }
+          },
+          {
+            "id": "cbc63032f6f23143",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 296.5
+  },
+  "right": {
+    "id": "825d4b322795c5f8",
+    "type": "split",
+    "children": [
+      {
+        "id": "9886b69b5ce1bb48",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "740e0f5394904464",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2024-10-19.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2024-10-19"
+            }
+          },
+          {
+            "id": "ca5c3d2a95a27db1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2024-10-19.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2024-10-19"
+            }
+          },
+          {
+            "id": "d2af6ac819902f3e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4db38cd98835f112",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2024-10-19.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2024-10-19"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "6a7b1912be106fe4",
+  "lastOpenFiles": [
+    "1-Windows-Skill tree/Reading list Per-Phase.md",
+    "New Topics.md",
+    "deep_dive.md.md",
+    "Japan Goals.md",
+    "Current topic keyword to find.md",
+    "2024-12-28.md",
+    "Class methods.md",
+    "2024-12-09.md",
+    "2024-11-11.md",
+    "2024-11-09.md",
+    "2024-10-19.md",
+    "Programming Languages/x86-64 assembly/2024-10-21.md",
+    "Programming Languages/x86-64 assembly/4. Subroutines 2.md",
+    "2024-08-18.md",
+    "2024-08-13.md",
+    "2024-07-05.md",
+    "Programming Languages/C learning/2024-07-11.md",
+    "Programming Languages/C learning/2024-07-01.md",
+    "Programming Languages/C learning/2024-06-30.md",
+    "Programming Languages/C learning/2024-06-29.md",
+    "Programming Languages/C learning/2024-06-27.md",
+    "Programming Languages/C learning/2024-06-12.md",
+    "Tools/make/make basics.md",
+    "Tools/GTK framework/Toolkit API's.md",
+    "Tools/GTK framework/GtkTreeView.canvas",
+    "Tools/GTK framework/GTK Classes Uncovered.canvas",
+    "Tools/GTK framework/Getting Started.md",
+    "Tools/GTK framework/g_signal_connect.canvas",
+    "Tools/GTK framework/Basics.md",
+    "Projects/Context Aware Firewall/Untitled 1.canvas",
+    "Projects/Context Aware Firewall/Firewall Problem statement (1741).canvas",
+    "Network internal working/Untitled.canvas",
+    "Programming Languages/x86-64 assembly/Understanding stack & Register Preservation of Calling conventions.canvas",
+    "Programming Languages/x86-64 assembly/Assembly structure.canvas",
+    "Operating Systems/Untitled.canvas",
+    "Network internal working/network working at kernel level.canvas",
+    "1-Linux-Skill tree",
+    "1-Windows-Skill tree",
+    "Programming Languages/Dart",
+    "Programming Languages/Golang",
+    "Pasted image 20251014082115.png",
+    "OpenGL",
+    "Raspi pico",
+    "Japanese",
+    "Pasted image 20250530152700.png",
+    "Pasted image 20250530152633.png",
+    "Pasted image 20250530151242.png",
+    "Pasted image 20250530151038.png",
+    "Pasted image 20250530143711.png",
+    "Pasted image 20250530143621.png",
+    "Pasted image 20250529163353.png",
+    "Pasted image 20250529163209.png",
+    "Pasted image 20250516135545.png",
+    "Tools/make",
+    "Tools/gcc",
+    "Compilers/Gcc"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"0020da088fa93cb6","type":"text","text":"GtkCellRenderer()","x":-104,"y":-128,"width":204,"height":50},
+		{"id":"2d4d56c04d81e4a8","type":"text","text":"GtkTreeViewColumn()","x":-104,"y":-178,"width":244,"height":50},
+		{"id":"6bed52c0bd83c4ce","type":"text","text":"GtkTreeView()","x":-104,"y":-228,"width":184,"height":50},
+		{"id":"d9ecb3fa83edd2aa","type":"text","text":"GtkTreeModel()","x":-104,"y":-78,"width":184,"height":50},
+		{"id":"a1c0444967a9a817","type":"text","text":"GtkTreeView Family","x":-104,"y":-340,"width":224,"height":60},
+		{"id":"24ba6c5a0a48852b","type":"text","text":"GtkCellRendererText","x":308,"y":-168,"width":232,"height":50},
+		{"id":"374c3db1e57ac751","type":"text","text":"GtkCellRendererPixbuf","x":308,"y":-118,"width":250,"height":50},
+		{"id":"42a63aee7bedd679","type":"text","text":"GtkCellRendererToggle","x":308,"y":-68,"width":250,"height":50},
+		{"id":"20cb035abd418d79","type":"text","text":"Model View Controller Design","x":-48,"y":97,"width":288,"height":50},
+		{"id":"d03e66c216ac066b","type":"text","text":"Model","x":-122,"y":195,"width":130,"height":50},
+		{"id":"958226d886a61e14","type":"text","text":"View","x":36,"y":195,"width":120,"height":50},
+		{"id":"bf15847d49e0a330","type":"text","text":"Controller","x":180,"y":195,"width":143,"height":50},
+		{"id":"38dc6ae190017efe","type":"text","text":"GtkListStore","x":-410,"y":380,"width":177,"height":50},
+		{"id":"2fcf7a582cbb395f","type":"text","text":"GtkTreeStore","x":-414,"y":330,"width":181,"height":50},
+		{"id":"44e66686f57b0cbb","x":-639,"y":211,"width":159,"height":50,"type":"text","text":"GtkTreeIter"}
+	],
+	"edges":[
+		{"id":"35ff6f3f7b822a33","fromNode":"a1c0444967a9a817","fromSide":"left","toNode":"6bed52c0bd83c4ce","toSide":"left"},
+		{"id":"f1a0947c77ad5bf7","fromNode":"a1c0444967a9a817","fromSide":"left","toNode":"2d4d56c04d81e4a8","toSide":"left"},
+		{"id":"df893b81c7f6f61d","fromNode":"a1c0444967a9a817","fromSide":"left","toNode":"0020da088fa93cb6","toSide":"left","label":"Components"},
+		{"id":"27bbf1daaac6c52e","fromNode":"a1c0444967a9a817","fromSide":"left","toNode":"d9ecb3fa83edd2aa","toSide":"left"},
+		{"id":"82198593b4e4e658","fromNode":"0020da088fa93cb6","fromSide":"right","toNode":"24ba6c5a0a48852b","toSide":"left"},
+		{"id":"f663659aa61f877f","fromNode":"0020da088fa93cb6","fromSide":"right","toNode":"374c3db1e57ac751","toSide":"left"},
+		{"id":"a8061682fe6abba5","fromNode":"0020da088fa93cb6","fromSide":"right","toNode":"42a63aee7bedd679","toSide":"left"},
+		{"id":"fb0bf3b489dea967","fromNode":"20cb035abd418d79","fromSide":"bottom","toNode":"d03e66c216ac066b","toSide":"top"},
+		{"id":"e6fb7588628035ea","fromNode":"20cb035abd418d79","fromSide":"bottom","toNode":"958226d886a61e14","toSide":"top"},
+		{"id":"c44c488debc6376d","fromNode":"20cb035abd418d79","fromSide":"bottom","toNode":"bf15847d49e0a330","toSide":"top"},
+		{"id":"a0cd2e7d9c8ba0ad","fromNode":"d03e66c216ac066b","fromSide":"left","toNode":"2fcf7a582cbb395f","toSide":"right","label":"hold\nmultilevel\ndata"},
+		{"id":"f74113bb03b75710","fromNode":"d03e66c216ac066b","fromSide":"bottom","toNode":"38dc6ae190017efe","toSide":"right","label":"hold flat\ndata"}
+	]
+}

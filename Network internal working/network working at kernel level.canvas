@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"4689c2e824f7a50f","type":"text","text":"Networking internal working","x":-13,"y":-520,"width":277,"height":60},
+		{"id":"412e1eeec7e13f58","type":"text","text":"User space interfaces(system calls and files){socket access}","x":-23,"y":-360,"width":297,"height":69},
+		{"id":"40d48e17c24fc1da","x":-480,"y":-208,"width":250,"height":60,"type":"text","text":"/proc/net"},
+		{"id":"43d8bb602c5867f9","x":1,"y":-208,"width":250,"height":60,"type":"text","text":"sys_socket\n(sys/socket.h)"},
+		{"id":"39d978ccc7a1645a","x":440,"y":-208,"width":250,"height":60,"type":"text","text":"sock_ioctl\n(sys/ioctl.h)"},
+		{"id":"37f5fb0859b2ab08","x":31,"y":-57,"width":189,"height":277,"type":"text","text":"System Calls:-\nsys_socketcall\nsys_connect\nsys_bind\nsys_accept\nsys_bind\nsys_listen\nsys_sendmsg\nsys_recvmsg\nsys_setsockopt"},
+		{"id":"b894e82256382191","x":-480,"y":-105,"width":250,"height":145,"type":"text","text":"Functions:-\ntcp4_seq_show\nsg_proc_seq_show_dev\nrt_cache_seq_show"},
+		{"id":"b4265d3f8f3d94ad","x":460,"y":-720,"width":250,"height":60,"type":"text","text":"Functionalities layer"},
+		{"id":"bea36223ac44be5c","x":980,"y":-355,"width":250,"height":60,"type":"text","text":"Virtual"},
+		{"id":"be7ca1d11f928fbe","x":980,"y":-208,"width":250,"height":60,"type":"text","text":"Protocol families"}
+	],
+	"edges":[
+		{"id":"f19411fc0911b564","fromNode":"4689c2e824f7a50f","fromSide":"bottom","toNode":"412e1eeec7e13f58","toSide":"top"},
+		{"id":"9ef46d52f8701579","fromNode":"412e1eeec7e13f58","fromSide":"left","toNode":"40d48e17c24fc1da","toSide":"top"},
+		{"id":"25ae8a0ab62820a2","fromNode":"40d48e17c24fc1da","fromSide":"bottom","toNode":"b894e82256382191","toSide":"top"},
+		{"id":"af27e90072e086ac","fromNode":"43d8bb602c5867f9","fromSide":"bottom","toNode":"37f5fb0859b2ab08","toSide":"top"},
+		{"id":"fb5ac211750f0599","fromNode":"412e1eeec7e13f58","fromSide":"bottom","toNode":"43d8bb602c5867f9","toSide":"top"},
+		{"id":"33b2a0475d8ab39d","fromNode":"412e1eeec7e13f58","fromSide":"right","toNode":"39d978ccc7a1645a","toSide":"top"},
+		{"id":"28c8ad4f4f1cec00","fromNode":"b4265d3f8f3d94ad","fromSide":"bottom","toNode":"412e1eeec7e13f58","toSide":"top"},
+		{"id":"e6fbe8e5fa7a84ec","fromNode":"b4265d3f8f3d94ad","fromSide":"bottom","toNode":"bea36223ac44be5c","toSide":"top"},
+		{"id":"51162446db77fac4","fromNode":"bea36223ac44be5c","fromSide":"bottom","toNode":"be7ca1d11f928fbe","toSide":"top"}
+	]
+}

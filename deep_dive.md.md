@@ -1,0 +1,8 @@
+- fwrite working
+- mapping the file with mmap for faster reads
+- asynchronous prefetching in file reading
+- posix_memalign
+- pread
+- splice() or sendfile() --> zero copy transfer?
+- explain `%z` and why it's used with `size_t` (because yes, that thing is architecture-dependent
+- what bugs does (int) typecasting have which is prevented when using the static_cast<int>.  which avoids weird bugs from C-style casting
